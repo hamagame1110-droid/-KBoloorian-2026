@@ -93,7 +93,7 @@ class KBoloorianIME : InputMethodService() {
         keyboard.addView(bottom)
     }
 
-    private fun key(label: String, color: Int, size: Float, action: () -> Unit, params: LinearLayout.LayoutParams? = null): TextView {
+    private fun key(label: String, color: Int, size: Float, params: LinearLayout.LayoutParams? = null, action: () -> Unit): TextView {
         return TextView(this).apply {
             text = label
             textSize = size
